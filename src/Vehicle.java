@@ -107,7 +107,7 @@ public abstract class Vehicle implements Rentable {
         // Handle damage reporting
         double damageCost = 0;
 
-// ✅ ใช้ try-catch เพื่อวนซ้ำจนได้ค่าที่ถูกต้อง
+// Use try-catch to repeat until the value is obtained
         int damageChoice = 0;
         while (true) {
             try {

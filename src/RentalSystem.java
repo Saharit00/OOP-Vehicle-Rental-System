@@ -10,8 +10,18 @@ public class RentalSystem {
 
         System.out.print("Enter your name: ");
         String name = scanner.nextLine();
-        System.out.print("Enter your ID: ");
-        String id = scanner.nextLine();
+
+        String id;
+        while (true) {
+            System.out.print("Enter your ID: ");
+            id = scanner.nextLine();
+            try {
+                Integer.parseInt(id);
+                break;
+            } catch (NumberFormatException e) {
+                System.out.println("Please enter numbers only.");
+            }
+        }
 
         //Polymorphism
         //Polymorphic
@@ -235,4 +245,5 @@ public class RentalSystem {
             }
         }
     }
+
 }
